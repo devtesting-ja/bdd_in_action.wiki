@@ -9,6 +9,4 @@ Welcome to the bdd_in_action wiki!
 * [1.3 Introducing Behavior-Driven Development](./part1-1-3)
 * [1.4 Benefits of BDD](./part1-1-4)
 * [1.5 Disadvantages and potential challenges of BDD](./part1-1-5)
-
-
-
+* [1.6 Summary](./part1-1-6)
