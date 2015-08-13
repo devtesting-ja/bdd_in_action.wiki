@@ -1,0 +1,11 @@
+Welcome to the bdd_in_action wiki!
+
+## Part 1 First steps
+
+### 1 Building software that makes a difference
+
+* 1.1 BDD from 50,000 feet
+* 1.2 What problems are you trying to solve?
+* [1.3 Introducing Behavior-Driven Development](./part1-1-3)
+
+
