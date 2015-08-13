@@ -8,5 +8,7 @@ Welcome to the bdd_in_action wiki!
 * 1.2 What problems are you trying to solve?
 * [1.3 Introducing Behavior-Driven Development](./part1-1-3)
 * [1.4 Benefits of BDD](./part1-1-4)
+* [1.5 Disadvantages and potential challenges of BDD](./part1-1-5)
+
 
 
