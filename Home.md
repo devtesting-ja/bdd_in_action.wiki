@@ -10,3 +10,7 @@ Welcome to the bdd_in_action wiki!
 * [1.4 Benefits of BDD](./part1-1-4)
 * [1.5 Disadvantages and potential challenges of BDD](./part1-1-5)
 * [1.6 Summary](./part1-1-6)
+
+### 2 BDD -- the whirlwind tour
+
+* [2.1 Introducing the train timetable application](./part1-2-1)
