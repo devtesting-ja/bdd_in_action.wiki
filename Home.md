@@ -13,4 +13,6 @@ Welcome to the bdd_in_action wiki!
 
 ### 2 BDD -- the whirlwind tour
 
+仮想プロジェクトを題材にしてBDDを実践する様子を説明する。
+
 * [2.1 Introducing the train timetable application](./part1-2-1)
