@@ -16,3 +16,5 @@ Welcome to the bdd_in_action wiki!
 仮想プロジェクトを題材にしてBDDを実践する様子を説明する。
 
 * [2.1 Introducing the train timetable application](./part1-2-1)
+* [2.2 Determining the value proposition of the application](./part1-2-2)
+* [2.3 Requirements analysis: discovering and understanding features](./part1-2-3)
