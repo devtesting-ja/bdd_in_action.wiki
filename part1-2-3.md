@@ -54,5 +54,42 @@ So that I can get to my destination quickly
 
 ## 2.3.2 Breaking features down into stories
 
-## 2.3.3 Illustrating the stories with examples
+* フィーチャは着手できる程度に詳しくなっていればよい、でも、より小さなフィーチャに分割することもよくある
+* アジャイルプロジェクトでは…
+    * フィーチャをユーザーストーリーに分割する
+    * ユーザーストーリーは問題の一面を表している
+    * 一回のイテレーションでリリースできるくらいの大きさ
+* "Provide travellers with optimal litneraties"は一度のリリースで扱うには大きすぎる
+    * 開発者としては、経路を特定するには電車の乗り継ぎを考えないといけないはずで、かなり大変そう…
+    * 全部作る前にユーザーインターフェイスについてフィードバックが欲しい
+* ストーリーに分割
+    * 同じ路線上の駅間の最適な経路を見つける
+    * 目的駅に向けて出発する次の電車の発車時刻を見つける
+    * 異なる路線上の駅間の最適な経路を見つける
 
+'''
+Story: Find the optimal itinerary between stations on the same 
+In order to get to my destination on time
+As a commuter
+I want to know what train I should take
+'''
+
+'''
+Story: Find out what time the next trains for my destination station leave
+In order to plan my trips more effectively
+As a commuter
+I want to know the next trains going to my destination
+'''
+
+'''
+Story: Find the optimal itinerary between stations on different lines
+In order to get to my destination on time
+As a commuter
+I want to know what train I should take
+And details for any connections I need to make
+'''
+
+* これらのストーリーは決して変えられない仕様というわけではない
+* ステークホルダーからのフィードバックに基づいて、ストーリーを洗練したり、削除したり、追加したり
+
+## 2.3.3 Illustrating the stories with examples
