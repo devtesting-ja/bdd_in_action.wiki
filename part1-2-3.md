@@ -59,7 +59,7 @@ So that I can get to my destination quickly
     * フィーチャをユーザーストーリーに分割する
     * ユーザーストーリーは問題の一面を表している
     * 一回のイテレーションでリリースできるくらいの大きさ
-* "Provide travellers with optimal litneraties"は一度のリリースで扱うには大きすぎる
+* "Provide travellers with optimal itineraties"は一度のリリースで扱うには大きすぎる
     * 開発者としては、経路を特定するには電車の乗り継ぎを考えないといけないはずで、かなり大変そう…
     * 全部作る前にユーザーインターフェイスについてフィードバックが欲しい
 * ストーリーに分割
