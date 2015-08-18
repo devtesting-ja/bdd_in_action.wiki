@@ -67,27 +67,27 @@ So that I can get to my destination quickly
     * 目的駅に向けて出発する次の電車の発車時刻を見つける
     * 異なる路線上の駅間の最適な経路を見つける
 
-'''
+```
 Story: Find the optimal itinerary between stations on the same 
 In order to get to my destination on time
 As a commuter
 I want to know what train I should take
-'''
+```
 
-'''
+```
 Story: Find out what time the next trains for my destination station leave
 In order to plan my trips more effectively
 As a commuter
 I want to know the next trains going to my destination
-'''
+```
 
-'''
+```
 Story: Find the optimal itinerary between stations on different lines
 In order to get to my destination on time
 As a commuter
 I want to know what train I should take
 And details for any connections I need to make
-'''
+```
 
 * これらのストーリーは決して変えられない仕様というわけではない
 * ステークホルダーからのフィードバックに基づいて、ストーリーを洗練したり、削除したり、追加したり
