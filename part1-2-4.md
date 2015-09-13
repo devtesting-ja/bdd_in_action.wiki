@@ -251,8 +251,14 @@ proposedTrainTimes = itineraryService.findNextDepartures(departure, destination,
         * Spock の given when then の形式で ItineraryService をテストしてる
     * Specificationがエラーになったら、今度こそプロダクトコードの実装を始められる
     * 本文参照（51ページ）
-        * 時刻表は別サービスにするのがよい
-        * `timeTableService`
+        * iteneraryサービスの責務
+            * 時刻表に基づいて到着時刻と経路の詳細を算出すること
+        * 時刻表は別の関心ごとになるので、別サービスにしておくのが筋
+        * `TimeTableService`
+            * 出発地点と到着地点を指定すると、運行情報を返す
+            * 指定された運行情報について、特定の駅における到着時刻を返す
+    * Specificationでは、TimeTableServiceをモックにして先に進めていく
+
 
 
 
