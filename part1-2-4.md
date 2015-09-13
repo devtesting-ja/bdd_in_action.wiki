@@ -102,7 +102,9 @@ $ git checkout -b start origin/start
     * 前に示したexampleにちょっと追加したもの
     * train-timetables/src/test/resources/stories/itineraries/find_next_train_departures.story
 
-```Listing 2.1 Acceptance criteria expressed in JBehave
+Listing 2.1 Acceptance criteria expressed in JBehave
+
+```
 # ストーリーのタイトル
 Find out what time the next trains for my destination station leave
 
