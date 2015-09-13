@@ -1,4 +1,3 @@
-Welcome to the bdd_in_action wiki!
 
 ## Part 1 First steps
 
@@ -18,3 +17,7 @@ Welcome to the bdd_in_action wiki!
 * [2.1 Introducing the train timetable application](./part1-2-1)
 * [2.2 Determining the value proposition of the application](./part1-2-2)
 * [2.3 Requirements analysis: discovering and understanding features](./part1-2-3)
+* [2.4 Implementation: building and delivering features](./part1-2-4)
+* [2.5 Maintenance](./part1-2-5)
+* [2.6 Summary](./part1-2-6)
+
