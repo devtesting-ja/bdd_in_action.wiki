@@ -16,7 +16,7 @@
     * ステークホルダーやQAが、アプリケーションに期待するように動作しているかを判断するもの
 
 * Jillとの会話は、問題領域を理解するためにいいことだった
-    * もっと体系的なやり方を採用していれば、より多くの情報を得ることが出来たはず
+    * もっと構造化された表現を採用していれば、より多くの情報を得ることが出来たはず
     * BDDでは次のようなフォーマットを使う
         * Gherkin記法と言われたりもするが、厳密には違う
         * GherkinはCucumberや関連するツールで使われているもので、ここで紹介しているやつはJBehaveでも使える
@@ -65,3 +65,62 @@ Then I should be told about the trains at: 8:02, 8:11, 8:14
 
 * このexampleを複雑な要件としてまとめ上げる前に、これらを受け入れ基準としてexecutable specificationにするやり方を見ていこう
 * JBehave Maven Git を使う
+
+## 2.4.2 Setting up Maven and Git
+
+省略
+
+```
+# Maven のインストール
+$ brew install maven
+
+# サンプルソースコード
+$ git clone git@github.com:bdd-in-action/chapter-2.git
+or
+$ git clone https://github.com:bdd-in-action/chapter-2.git
+
+# ディレクトリを移動して
+$ cd chapter-2/train-timetables
+
+# テストを実行
+$ mvn verify
+
+# テスト結果を見る
+$ 
+
+# 0から作りたいときは start ブランチから始めるとよい
+$ git checkout -b start origin/start
+```
+## 2.4.3 Executable specifications: automating the acceptance criteria
+
+* 受け入れ基準を構造化されたexampleにしておくといろいろ便利なことがある
+    * ビジネスのニーズや求めていることについて議論する出発点になる
+    * 読み間違いを防げるし、抽象的に書いたものと比べて誤解されにくい
+    * 何よりも自動化しやすい
+* BDD のツールでは独自の言語（DSL？）を使う
+    * ここでは JBehave のシナリオを使う
+    * 前に示したexampleにちょっと追加したもの
+    * train-timetables/src/test/resources/stories/itineraries/find_next_train_departures.story
+
+```Listing 2.1 Acceptance criteria expressed in JBehave
+# ストーリーのタイトル
+Find out what time the next trains for my destination station leave
+
+# ストーリーの説明。自由記述
+Narrative:
+In order to to plan my trips more effectively
+As a commuter
+I want to know the next trains going to my destination
+
+# ここからシナリオ
+Scenario: Find the optimal itinerary between stations on the same line
+# 事前条件
+Given Western line trains from Emu Plains leave Parramatta for Town Hall at 7:58, 8:00, 8:02, 8:11, 8:14, 8:21, 8:31, 8:36
+# テストしたいアクション（振る舞い？）
+When I want to travel from Parramatta to Town Hall at 8:00
+# 期待結果
+Then I should be told about the trains at: 8:02, 8:11, 8:14, 8:21
+```
+
+* JBehave では
+    * 一つのシナリオに
