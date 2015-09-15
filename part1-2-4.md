@@ -38,7 +38,7 @@ When I want to travel from Parramatta to Town Hall at 8:00
 Then I should be told to take the 8:02 train
 ```
 
-* 前にJillと会話しているとき、一つの路線に二つの進路あると言っていたので、このGiven節は完全ではない。
+* 前にJillと会話しているとき、一つの路線には上りと下りがあると言っていたので、このGiven節は完全ではない。
     * 開始地点と方向を追加しないといけない。あるいは、到着地点を指定すれば方向は自動的に定まる。
 
 * 書きなおしてみた
