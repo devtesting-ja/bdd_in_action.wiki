@@ -21,3 +21,19 @@
 * [2.5 Maintenance](./part1-2-5)
 * [2.6 Summary](./part1-2-6)
 
+## Part 2 What do I want? Defining requirements using BDD
+
+* [まえがき](./part2)
+
+### 3 Understanding the business goals: Feature Injection and related techniques
+
+* [まえがき](./part2-3)
+* [3.1 Introducing Flying High Airlines](./part2-3-1)
+* [3.2 Feature Injection](./part2-3-2)
+* [3.3 What do you want to achieve? Start with vision](./part2-3-3)
+* [3.4 How well it benefit the business? Identify the business goals](./part2-3-4)
+* [3.5 Impact Mapping: a visual approach](./part2-3-5)
+* [3.6 Who will benefit? Identify stakeholder and theire needs](./part2-3-6)
+* [3.7 What do you need to build? Identify capabilities](./part2-3-7)
+* [3.8 What features will provide the most ROI? The Purpose-Based Alignment Model](./part2-3-8)
+* [3.9 Summary](./part2-3-9)
