@@ -69,7 +69,7 @@
 * アウトプットに納得いくまで、フィーチャのスコープを広げないといけない
 * 抽象度の高い具体例を使うと効果的
 
-### 3.2.3 Putting it all together
+### 3.2.4 Putting it all together
 
 * Feature Injection in Nutshell
     * ビジネス上のバリューに対してシステムに期待されていることを明らかにする（活動）
