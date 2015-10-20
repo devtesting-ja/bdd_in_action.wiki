@@ -21,3 +21,31 @@
 * システムを業務で使ってる人からすれば、ビジネス目標の達成を支援するようになっていて欲しい
 * スコープや実装が当初の想定とは多少ぶれていても、実際にそういう風に作られているなら、システムの開発は成功だと思われるだろう
 * 契約書に書いた要件通りであったとしても、ビジネス目標にそぐわなければ、それは失敗だと思われるだろう
+
+### 3.4.1 Writing good business goals
+
+* ビジネス目標
+    * ビジネスバリューやビジネス機会に焦点を当てた、抽象度の高い文章
+    * 経営陣が内容について議論できるもの
+
+* たとえばこんな感じ
+    * Increase ticket sales by 5% over the next year by encouraging travellers to fly with Flying High rather than with a rival company.
+    * ライバル会社よりも搭乗者数を増やして、来年度中に旅券の売り上げを5%増やすこと。
+
+* プロジェクトの Why を端的に表現している
+    * なぜこのソフトウェアを作らないといけないんだっけ
+* プロジェクトビジョンと同様、コミュニケーションが足りなすぎる
+    * 開発チームにはぼんやりとした情報しか伝わらない
+* プロジェクトのスコープを理解するためにとても効果がある
+
+* In order to 形式（従来の As a 形式の変化形）で書くとこんな感じ
+    * この形式の特徴は目標（In order to）が先に来ること
+    * ステークホルダーのことを大事にしている心がけを表している
+    * 期待結果を強調することにもつながっている
+        * ビジネスにとってのバリューそのもの
+    * ステークホルダーがいるときは、so that から後ろは置き去りにされて、抽象度の高いケイパビリティの説明をビジネス目標とつなげて説明するのに苦戦することでしょう
+
+    In order to increase ticket sales by 5% over the next year
+    As the Flying High Sales Manager
+    I want to encourage travellers to fly with Flying High rather than with arival company
+
