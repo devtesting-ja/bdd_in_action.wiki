@@ -49,3 +49,12 @@
     As the Flying High Sales Manager
     I want to encourage travellers to fly with Flying High rather than with arival company
 
+
+pp.72
+WIP
+
+### 3.4.2 Show me the money—business goals and revenue
+
+WIP
+
+#### Exercise 3.3 
