@@ -1,11 +1,32 @@
 ## 3.5 Impact Mapping: a visual approach
 
-図 3.5 An impact map starts with the business goal you want to achieve.
+Gojko Adzicの著書「Impact Mapping (Provoking Thoughts, 2012)」で、ビジネスゴールとソフトウェアのフィーチャをすりあわせるビジュアルベースの手法が紹介されている。
 
-図 3.6 The second layer of an impact map investigates who will benefit from, or who can help achieve, the business goal. It should also include anyone who might be in a position to prevent this goal from happening.
+インパクトマッピングは、ビジネスゴール・プロジェクトにかかわるアクター・プロジェクトのフィーチャの関係を視覚化する。要件分析の際などに使えるものだ。
 
-図 3.7 How can these stakeholders help achieve these goals?
+インパクトマップは、ステークホルダーと開発チームとの会話で作り上げるマインドマップだ。会話の際には、次の四つの問いに注目する。
 
-図 3.8 What can you do to encourage or allow the stakeholders to modify their behavior to help achieve the business goal?
+ * Why?
+ * Who?
+ * How?
+ * What?
+
+* 最初の問いは「why」（そもそもなぜそのソフトウェアをつくるのか）
+ * インパクトマップは、まずその中心にひとつのビジネスゴールを置くことからはじめる（→ 図 3.5 インパクトマップは、達成したいビジネスゴールから描きはじめる）。
+* 次は「who」（ステークホルダーは誰？ユーザーは誰？など）
+ * 要件分析の際に見過ごされがちなところ
+  * →どんなにすばらしい設計をしたところで、誰もその機能を使わないのなら無意味
+  * →ステークホルダーの思いがプロジェクトのゴールと食い違っているかもしれない。それを正すのもあなたの仕事だ
+ * ほとんどのプロジェクトで、最も重要なステークホルダーは顧客（エンドユーザー）だ
+ * でもそれだけではない。会社の重役たちやシステム管理者などもステークホルダーになる
+ * フリークエントフライヤープロジェクトのステークホルダー（図 3.6 インパクトマップの第二層では、ビジネスゴールの利益を受ける（その達成を助ける）のは誰かを調べる。ゴールの達成の妨げとなりそうな人も含めること）
+  * →マイレージ会員
+  * →コールセンターの要員
+* 次は「How」（ステークホルダーやユーザーはどのようにしてビジネスゴールを達成するのか？など）
+ * ...
+ * これを書き入れたのが図 3.7（ステークホルダーたちは、このゴールをどのようにして達成できるだろうか？）
+* 最後は「What」
+ * ...
+ * これを書き入れたのが図 3.8（ビジネスゴールの達成に向けてステークホルダーの振る舞いを返させるために、あなたは何ができるだろうか？）
 
 #### 練習問題 3.5
