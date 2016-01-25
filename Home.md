@@ -37,3 +37,13 @@
 * [3.7 What do you need to build? Identify capabilities](./part2-3-7)
 * [3.8 What features will provide the most ROI? The Purpose-Based Alignment Model](./part2-3-8)
 * [3.9 Summary](./part2-3-9)
+
+### 4 Defining and illustrating features
+
+* [まえがき](./part2-4)
+* [4.1 What is a "Feature" ?](./part2-4-1)
+* [4.2 Illustrating Features With Examples](./part2-4-2)
+* [4.3 Real Options: Don't Make Commitments Before You Have To](./part2-4-3)
+* [4.4 Deliberate Discovery](./part2-4-4)
+* [4.5 From Examples To Working Software: The Bigger Picture](./part2-4-5)
+* [4.6 Summary](./part2-4-6)
