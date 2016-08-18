@@ -1,3 +1,5 @@
+# 4.4 Deliberate Discovery（意図的な発見）
+
 Deliberate DiscoveryはReal Optionsの裏返し。ふたつでひとつみたいなもの。
 最初に提唱したのはDan Northで、Liz KeoghらLondon BDDコミュニティのメンバーが広げていった。
 
