@@ -47,3 +47,29 @@
 * [4.4 Deliberate Discovery](./part2-4-4)
 * [4.5 From Examples To Working Software: The Bigger Picture](./part2-4-5)
 * [4.6 Summary](./part2-4-6)
+
+### 5 From examples to executable specifications
+
+* [まえがき](./part2-5)
+* [5.1 Turning concrete examples into executable scenarios](./part2-5-1)
+* [5.2 Writing executable scenarios](./part2-5-2)
+* [5.3 Using tables in scenarios](./part2-5-3)
+* [5.4 Expressive scenarios: patterns and anti-patterns](./part2-5-4)
+* [5.5 Organizing your scenarios using feature files and tags](./part2-5-5)
+* [5.6 Summary](./part2-5-6)
+
+### 6 Automating the scenarios
+
+* [まえがき](./part2-6)
+* [6.1 Introduction to automating scenarios](./part2-6-1)
+* [6.2 Implementing step definitions: general](./part2-6-2)
+* [6.3 Implementing BDD more effectively with Thucydides](./part2-6-3)
+* [6.4 Automating scenarios in Java with JBehave](./part2-6-4)
+* [6.5 Automating scenarios in Java using Cucumber-JV](./part2-6-5)
+* [6.6 Automating scenarios in Python with Behave](./part2-6-6)
+* [6.7 Automating scenarios in .NET with SpecFlow](./part2-6-7)
+* [6.8 Automating scenarios in JavaScript with Cucumber-JS](./part2-6-8)
+* [6.9 Summary](./part2-6-9)
+
+## Part 3 How Do I Build It? Coding the BDD Way
+
