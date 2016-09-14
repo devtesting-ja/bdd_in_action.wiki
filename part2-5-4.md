@@ -223,9 +223,10 @@ JBehaveで同じようなことをしたければGivenStoriesキーワードが�
 
 ## 5.4.5 Avoid dependencies between scenarios
 
-It’s important to ...
+同じフィーチャーファイル内にあるシナリオであっても、それぞれが単独で動くようにしなければいけない。
+別のシナリオを実行してからでないと実行できないとか、そんな依存関係があってはだめ。
 
-For example, ...
+たとえば、eコマースサイトのシナリオをこんなふうに書いたとしよう。
 
     Scenario: Adding an item to the cart
       Given I select 'BDD in Action'
@@ -237,11 +238,16 @@ For example, ...
       When I pay for the items in my cart
       Then I should be sent a copy of 'BDD in Action'
 
-This is wrong on several levels. ...
+これはいろんな意味でだめ。
 
-In addition, ...
+まず、二番目のシナリオは最初のシナリオを実行した直後の状態でないと動かない。
+テスティングフレームワークはシナリオごとに環境を初期化するので、二番目のシナリオを実行するときにはカートが空になっているだろう。
+さらに、これらのシナリオが上から下へ順番に実行されるとも限らない。
 
-On another level, ...
+もうひとつの問題は、各シナリオの粒度が細かすぎること。あまりに細かすぎて、全体としての目的を見失ってしまう恐れがある。
+よい受け入れ条件とは、ビジネス上の目的をきちんととらえたものであって、それをどのように実現するかをとらえたものではない。
+
+こんなふうにしてみよう。
 
     Scenario: Buying an item
       Given I am looking for a good book to read
@@ -249,8 +255,4 @@ On another level, ...
       Then I should be sent my copy by specially trained environmentally
       friendly courier pigeon
 
-High-level scenarios ...
-
-Another way ...
-
-Of course, ...
+何を実装すべきなのかがよりわかりやすくなった。
