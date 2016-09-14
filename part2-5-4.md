@@ -81,7 +81,9 @@ Whenの狙いはテストしたいイベントやアクションを実行する�
     Then his application should be created in a pending state
     And he should be sent a PDF contract to sign by email
 
-This is very dense, ...
+「登録ページのどの項目に何を入力する」とか、ほんとうに必要？
+これはオンライン登録のテストであって、UIのテストではない。
+このあたりは上位レベルのステップとしてまとめてしまおう。
 
     Scenario: Register for online banking
     Given that Bill wants to register for online banking with the following details:
@@ -91,9 +93,11 @@ This is very dense, ...
     Then his application should be created in a pending state
     And he should be sent a PDF contract to sign by email
 
-This version ...
+入力すべき項目をテーブルにまとめることで、UIは気にせず登録プロセスに注目できるようになった。
 
-But this leads us to ...
+しかしここで、新たな疑問が発生する。「このへんの項目って、本当に必要なの？」
+このシナリオにおいて、各項目に入力する内容に深い意味はない。
+もっとシンプルにできるのではないだろうか。
 
     Scenario: Register for online banking
     Given that Bill wants to register for online banking
@@ -101,7 +105,7 @@ But this leads us to ...
     Then his application should be created in a pending state
     And he should be sent a PDF contract to sign by email
 
-This scenario does ....
+これで、本来のアクションにより注目できるようになった。
 
 ## 5.4.3 Writing expressive Then steps
 
