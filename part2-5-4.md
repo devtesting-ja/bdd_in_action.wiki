@@ -109,9 +109,11 @@ Whenの狙いはテストしたいイベントやアクションを実行する�
 
 ## 5.4.3 Writing expressive Then steps
 
-The Then step is ...
+Thenには、そのテストで期待する出力を書く。
 
-A common anti-pattern ...
+BDD初心者が陥りがちなアンチパターンが、WhenとThenの混同。
+よくできたシナリオは、ひとつのアクションだけをテストするようになっている。
+が、なれない人はこんなシナリオを書いてしまいがちだ。
 
     Scenario: Updating my account address
     Given I am logged in as a bank client
@@ -126,11 +128,10 @@ A common anti-pattern ...
     And I type 'Update'
     Then I should see the updated account details on the account summary page
 
-This is more of ...
+これは、振る舞いの説明というよりは単なるテストスクリプトだ。
+実装と密結合になってしまっている。
 
-TIP ...
-
-Once again, ...
+UIまわりの詳細をカットしてしまえば、こんなふうにできる。
 
     Given I am registered with online banking
     When I update my address details
@@ -138,7 +139,9 @@ Once again, ...
 
 ## 5.4.4 Providing background and context
 
-Another common way ...
+ひとつのステップから複数のシナリオを書くときにも重複が発生しがち。
+たとえば「マイレージ会員はサイトにログインできて、獲得ポイントを確認したりフライトを予約したりできる」といったパターン。
+次に示すのはGherkinでの例。
 
     Feature: Logging on to the 'My Flying High' website
       Frequent Flyer members can register on the 'My Flying High' website
@@ -164,9 +167,7 @@ Another common way ...
         Then he should be informed that his account has expired
         And he should be invited to renew his account
 
-These scenarios ...
-
-In Gherkin, ...
+Gherkinでは、こんな状況を回避するためにBackgroundキーワードを使える。
 
     Feature: Logging on to the 'My Flying High' website
       Frequent Flyer members can register on the 'My Flying High' website
@@ -190,16 +191,16 @@ In Gherkin, ...
         Then he should be informed that his account has expired
         And he should be invited to renew his account
 
-The Background keyword ...
+JBehaveで同じようなことをしたければGivenStoriesキーワードが使えるが、ちょっと面倒だ。
+このキーワードは、各シナリオの実行前あるいは実行後に、任意の「*.story」ファイル内のシナリオを実行する。
 
-In JBehave, you can do something similar ...
+ここではまず、次のような内容のファイル Martin_has_registered.story を用意する。
 
     Scenario: Registering for the site
     Given Martin is a Frequent Flyer member
     And Martin has registered online with a password of 'secret'
 
-Then you would modify ...
-
+そして、メインのファイルからこれを参照するように書き換える。
 
     Logging on to the 'My Flying High' website
 
