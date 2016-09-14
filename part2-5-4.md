@@ -87,8 +87,8 @@ Whenの狙いはテストしたいイベントやアクションを実行する�
 
     Scenario: Register for online banking
     Given that Bill wants to register for online banking with the following details:
-      first-name|surname|email |dob |street|city | postcode
-      Bill |Smith |bill@smith.com|01/01/1980| ... |Sydney| 2000
+      first-name|surname|email         |dob       |street|city  | postcode
+      Bill      |Smith  |bill@smith.com|01/01/1980| ...  |Sydney| 2000
     When he submits his application online
     Then his application should be created in a pending state
     And he should be sent a PDF contract to sign by email
