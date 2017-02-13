@@ -73,3 +73,39 @@
 
 ## Part 3 How Do I Build It? Coding the BDD Way
 
+### 7 From executable specifications to rock-solid automated acceptance tests
+
+* [まえがき](./part3-7)
+* [7.1 Writing industrial-strength acceptance tests](./part3-7-1)
+* [7.2 Automating your test setup process](./part3-7-2)
+* [7.3 Separating the what from the how](./part3-7-3)
+* [7.4 Summary](./part3-7-4)
+
+### 8 Automating acceptance criteria for the UI layer
+
+* [まえがき](./part3-8)
+* [8.1 When and how should you test the UI?](./part3-8-1)
+* [8.2 Automating web-based acceptance criteria using Selenium WebDriver](./part3-8-2)
+* [8.3 Using page objects to make your tests cleaner](./part3-8-3)
+* [8.4 Summary](./part3-8-4)
+
+### 9 Automating acceptance criteria for non-UI requirements
+
+* [まえがき](./part3-9)
+* [9.1 Balancing UI and non-UI acceptance tests](./part3-9-1)
+* [9.2 When to use non-UI acceptance tests](./part3-9-2)
+* [9.3 Types of non-UI automated acceptance tests](./part3-9-3)
+* [9.4 Defining and testing nonfunctional requirements](./part3-9-4)
+* [9.5 Discovering the design](./part3-9-5)
+* [9.6 Summary](./part3-9-6)
+
+### 10 BDD and unit testing
+
+* [まえがき](./part3-10)
+* [10.1 BDD, TDD, and unit testing](./part3-10-1)
+* [10.2 Going from acceptance criteria to implemented features](./part3-10-2)
+* [10.3 Exploring low-level requirements, discovering design, and and implementing more complex functionality](./part3-10-3)
+* [10.4 Tools that make BDD unit testing easier](./part3-10-4)
+* [10.5 Using executable specifications as living documentation](./part3-10-5)
+* [10.6 Summary](./part3-10-6)
+
