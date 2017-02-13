@@ -73,6 +73,8 @@
 
 ## Part 3 How Do I Build It? Coding the BDD Way
 
+* [まえがき](./part3)
+
 ### 7 From executable specifications to rock-solid automated acceptance tests
 
 * [まえがき](./part3-7)
